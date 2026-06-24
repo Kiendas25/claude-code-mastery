@@ -1,0 +1,26 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temp
+*.log
+*.tmp
+.cache/
+
+# Node (only if you add tooling/linters later)
+node_modules/
+npm-debug.log*
+
+# Local-only Claude Code settings (never commit secrets/local overrides)
+.claude/settings.local.json
+
+# Optional: keep the brainstorming spec out of the public-facing repo.
+# Comment this line out if you'd rather publish the design doc.
+docs/superpowers/
